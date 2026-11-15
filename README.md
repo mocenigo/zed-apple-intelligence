@@ -9,7 +9,7 @@ Zed extensions run as sandboxed WASM, so they can't call Apple APIs or draw Appl
 - `src/lib.rs`: the Zed extension. It registers and launches a language server.
 - `server/`: a native Rust language server. A small Swift bridge (`server/src/bridge.swift`, compiled by `build.rs`) calls `LanguageModelSession`, because FoundationModels has only a Swift API.
 
-The Writing Tools entries are code actions. Select text, or put the cursor in a paragraph, then click the lightning bolt in the gutter or press `ctrl-alt-w` (see Keybinding below):
+The Writing Tools entries are code actions. Select text, or put the cursor in a paragraph, then click the lightning bolt at the start of the line or press `ctrl-alt-a` (see Keybinding below):
 
 Proofread · Rewrite · Make Friendly · Make Professional · Make Concise · Summary · Key Points · Make List · Make Table
 
@@ -37,7 +37,7 @@ Extensions can't ship keybindings. Run "zed: open keymap file" and add this to `
 [
   {
     "context": "Editor",
-    "bindings": { "ctrl-alt-w": "editor::ToggleCodeActions" }
+    "bindings": { "ctrl-alt-a": "editor::ToggleCodeActions" }
   }
 ]
 ```
