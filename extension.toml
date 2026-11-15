@@ -1,0 +1,11 @@
+id = "apple-intelligence"
+name = "Apple Intelligence Writing Tools"
+version = "0.1.0"
+schema_version = 1
+authors = ["Roberto Avanzi"]
+description = "Proofread, rewrite, summarize text with Apple Intelligence (on-device Foundation Models) via code actions."
+
+[language_servers.apple-intelligence]
+name = "Apple Intelligence"
+languages = ["Plain Text", "Markdown", "LaTeX", "AsciiDoc", "Git Commit", "HTML", "reStructuredText", "Typst", "Org"]
+code_action_kinds = ["refactor.rewrite"]

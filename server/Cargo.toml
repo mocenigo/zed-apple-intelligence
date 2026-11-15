@@ -1,0 +1,13 @@
+[package]
+name = "apple-intelligence-lsp"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+lsp-server = "0.7"
+lsp-types = "0.97"
+serde_json = "1"
+
+[profile.release]
+strip = true
